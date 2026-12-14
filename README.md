@@ -1,2 +1,11 @@
 # My-First-Repo
+## LAB 7
 This is for practice.
+
+**bold**
+
+[GitHub](https.github.com)
+
+- item 1
+  
+- item2
